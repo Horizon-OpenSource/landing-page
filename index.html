@@ -33,6 +33,7 @@
     <link rel="stylesheet" href="css/about.css" />
     <link rel="stylesheet" href="css/videos.css" />
     <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/tb2.css" />
   </head>
 
   <body>
@@ -124,8 +125,14 @@
           </button>
 
           <a
+            class="button button--outline navbar__login"
+            href="https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net/sign-in"
+            data-i18n="tb2.signIn"
+            >Sign in</a
+          >
+          <a
             class="button button--primary navbar__cta"
-            href="https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net/"
+            href="https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net/sign-up"
             data-i18n="nav.getStarted"
             >Get Started</a
           >
@@ -155,7 +162,7 @@
             <div class="hero__actions">
               <a
                 class="button button--primary"
-                href="#contact"
+                href="https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net/sign-up"
                 data-i18n="hero.primaryCta"
               >
                 Get Started
@@ -358,6 +365,14 @@
                 <span data-i18n="segments.exportingSmall">
                   Sustainability · Reporting · Environmental Management
                 </span>
+                <div class="segment-card__action">
+                  <a
+                    class="button button--primary"
+                    href="https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net/sign-up?segment=exporting"
+                    data-i18n="tb2.exporting"
+                    >Start as an exporting company</a
+                  >
+                </div>
               </div>
             </article>
 
@@ -378,6 +393,14 @@
                 <span data-i18n="segments.corporationsSmall">
                   Operations · Multiple Locations · Environmental Monitoring
                 </span>
+                <div class="segment-card__action">
+                  <a
+                    class="button button--primary"
+                    href="https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net/sign-up?segment=industrial"
+                    data-i18n="tb2.industrial"
+                    >Start as an industrial company</a
+                  >
+                </div>
               </div>
             </article>
           </div>
@@ -723,6 +746,9 @@
             </p>
           </div>
 
+          <p class="tb2-notice" data-i18n="tb2.planNotice">
+            Proposed academic plans. No payment or subscription is activated.
+          </p>
           <div class="plans__grid">
             <article class="plan-card">
               <div class="plan-card__header">
@@ -759,7 +785,7 @@
 
               <a
                 class="button button--outline plan-card__cta"
-                href="#contact"
+                href="https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net/sign-up?plan=basic"
                 data-i18n="plans.basic.cta"
               >
                 Get Started
@@ -805,7 +831,7 @@
 
               <a
                 class="button button--primary plan-card__cta"
-                href="#contact"
+                href="https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net/sign-up?plan=pro"
                 data-i18n="plans.pro.cta"
               >
                 Choose Pro
@@ -860,7 +886,7 @@
 
               <a
                 class="button button--outline plan-card__cta"
-                href="#contact"
+                href="https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net/sign-up?plan=enterprise"
                 data-i18n="plans.enterprise.cta"
               >
                 Contact Us
@@ -892,7 +918,7 @@
             <div class="final-cta__actions">
               <a
                 class="button button--primary"
-                href="#contact"
+                href="https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net/sign-up"
                 data-i18n="finalCta.primary"
               >
                 Get Started
@@ -941,75 +967,29 @@
             </div>
           </div>
 
-          <form class="contact-form">
-            <div class="contact-form__group">
-              <label for="company-name" data-i18n="contact.companyName"
-                >Company Name</label
-              >
-              <input
-                id="company-name"
-                name="companyName"
-                type="text"
-                autocomplete="organization"
-                required
-              />
-            </div>
+          <div class="contact-form">
+            <h3 data-i18n="tb2.contactTitle">Explore EcoTrack</h3>
 
-            <div class="contact-form__group">
-              <label for="corporate-email" data-i18n="contact.email"
-                >Corporate Email</label
-              >
-              <input
-                id="corporate-email"
-                name="corporateEmail"
-                type="email"
-                autocomplete="email"
-                required
-              />
-            </div>
+            <p class="tb2-notice" data-i18n="tb2.contactNotice">
+              Direct contact requests are not enabled yet.
+            </p>
 
-            <div class="contact-form__row">
-              <div class="contact-form__group">
-                <label for="sector" data-i18n="contact.sector">Sector</label>
-                <input id="sector" name="sector" type="text" required />
-              </div>
-
-              <div class="contact-form__group">
-                <label for="phone" data-i18n-html="contact.phone"
-                  >Phone <span>(Optional)</span></label
-                >
-                <input id="phone" name="phone" type="tel" autocomplete="tel" />
-              </div>
-            </div>
-
-            <div class="contact-form__group">
-              <label for="message" data-i18n="contact.message">Message</label>
-
-              <textarea
-                id="message"
-                name="message"
-                rows="5"
-                placeholder="Tell us briefly about your environmental management needs."
-                data-i18n-placeholder="contact.messagePlaceholder"
-                required
-              ></textarea>
-            </div>
-
-            <label class="contact-form__consent">
-              <input name="consent" type="checkbox" required />
-              <span data-i18n="contact.consent"
-                >I agree to be contacted regarding my request.</span
-              >
-            </label>
-
-            <button
-              class="button button--primary contact-form__submit"
-              type="submit"
-              data-i18n="contact.submit"
+            <a
+              class="button button--primary"
+              href="https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net/sign-up"
+              data-i18n="nav.getStarted"
+              >Get Started</a
             >
-              Send Request
-            </button>
-          </form>
+
+            <a
+              class="button button--outline"
+              href="https://github.com/Horizon-OpenSource"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="tb2.github"
+              >Project on GitHub</a
+            >
+          </div>
         </div>
       </section>
       <!-- ===== CONTACT END ===== -->
@@ -1054,26 +1034,8 @@
               </article>
 
               <article class="team-member">
-                <div class="team-member__avatar" aria-hidden="true">RT</div>
-                <h4>Rolando Andre Torres Diaz</h4>
-                <p data-i18n="about.developer">Developer</p>
-              </article>
-
-              <article class="team-member">
                 <div class="team-member__avatar" aria-hidden="true">AL</div>
                 <h4>Alex Rodrigo Lacuta Lima</h4>
-                <p data-i18n="about.developer">Developer</p>
-              </article>
-
-              <article class="team-member">
-                <div class="team-member__avatar" aria-hidden="true">AE</div>
-                <h4>Aaron André Espinoza Flores</h4>
-                <p data-i18n="about.developer">Developer</p>
-              </article>
-
-              <article class="team-member">
-                <div class="team-member__avatar" aria-hidden="true">HP</div>
-                <h4>Harrison Hubert Payesa Torres</h4>
                 <p data-i18n="about.developer">Developer</p>
               </article>
             </div>
@@ -1123,6 +1085,25 @@
       <!-- ===== TEAM VIDEO END ===== -->
 
       <!-- ===== FOOTER START ===== -->
+
+      <section class="tb2-legal" id="terms">
+        <div class="container">
+          <h2 data-i18n="footer.terms">Terms and Conditions</h2>
+          <p data-i18n="tb2.termsText">
+            EcoTrack is an academic software prototype.
+          </p>
+        </div>
+      </section>
+
+      <section class="tb2-legal" id="privacy">
+        <div class="container">
+          <h2 data-i18n="tb2.privacy">Privacy Notice</h2>
+          <p data-i18n="tb2.privacyText">
+            Use fictional test data and avoid confidential information.
+          </p>
+        </div>
+      </section>
+
       <footer class="footer">
         <div class="container">
           <div class="footer__top">
@@ -1160,6 +1141,27 @@
               >
               <span class="footer__pending-link" data-i18n="footer.terms"
                 >Terms &amp; Conditions</span
+              >
+
+              <a href="#terms" data-i18n="footer.terms">
+                Terms and Conditions
+              </a>
+
+              <a href="#privacy" data-i18n="tb2.privacy"> Privacy Notice </a>
+
+              <a
+                href="https://frontend-web-application-hsguchejhuepgybe.northcentralus-01.azurewebsites.net/sign-in"
+                data-i18n="tb2.signIn"
+              >
+                Sign in
+              </a>
+
+              <a
+                href="https://github.com/Horizon-OpenSource"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="tb2.github"
+                >Project on GitHub</a
               >
             </nav>
           </div>
