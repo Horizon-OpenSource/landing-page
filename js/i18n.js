@@ -617,6 +617,40 @@ const translations = {
   },
 };
 
+translations.en.tb2 = {
+  signIn: "Sign in",
+  exporting: "Start as an exporting company",
+  industrial: "Start as an industrial company",
+  planNotice:
+    "Proposed academic plans. No payment or subscription is activated.",
+  contactTitle: "Explore EcoTrack",
+  contactNotice:
+    "Direct contact requests are not enabled yet. Explore the prototype or visit our public project.",
+  github: "Project on GitHub",
+  privacy: "Privacy Notice",
+  termsText:
+    "EcoTrack is an academic software prototype. Results require independent verification before official environmental reporting. Commercial subscriptions are not active.",
+  privacyText:
+    "The landing page stores your language preference locally. The web application processes account and organization information. Use fictional test data and avoid confidential information.",
+};
+
+translations.es.tb2 = {
+  signIn: "Iniciar sesión",
+  exporting: "Comenzar como empresa exportadora",
+  industrial: "Comenzar como empresa industrial",
+  planNotice:
+    "Planes académicos propuestos. No se activa ningún pago ni suscripción.",
+  contactTitle: "Explora EcoTrack",
+  contactNotice:
+    "Las solicitudes de contacto aún no están habilitadas. Explora el prototipo o visita nuestro proyecto público.",
+  github: "Proyecto en GitHub",
+  privacy: "Aviso de privacidad",
+  termsText:
+    "EcoTrack es un prototipo académico de software. Los resultados requieren verificación independiente antes de utilizarlos en reportes ambientales oficiales. Las suscripciones comerciales no están activas.",
+  privacyText:
+    "La landing page almacena localmente tu preferencia de idioma. La aplicación web procesa información de cuentas y organizaciones. Utiliza datos ficticios y evita información confidencial.",
+};
+
 function getTranslation(language, key) {
   return key
     .split(".")

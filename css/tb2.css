@@ -1,0 +1,53 @@
+.segment-card__action {
+  margin-top: 24px;
+}
+
+.segment-card__action .button {
+  white-space: normal;
+  text-align: center;
+}
+
+.tb2-notice {
+  margin: 16px 0;
+  line-height: 1.6;
+  color: var(--slate-600);
+}
+
+.tb2-legal {
+  padding: 32px 0;
+  background: var(--surface);
+  scroll-margin-top: 100px;
+}
+
+.tb2-legal p {
+  margin-top: 12px;
+  max-width: 850px;
+  line-height: 1.7;
+}
+
+.contact-form > .button {
+  margin-top: 12px;
+}
+
+.about__team-grid {
+  max-width: 640px;
+  margin-inline: auto;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 768px) {
+  .about__team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar__login {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .navbar__login {
+    display: none;
+  }
+}
